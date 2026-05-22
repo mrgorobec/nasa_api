@@ -1,6 +1,6 @@
 pyopenssl
 requests>=2.20.0
-pytest==2.9.0
+pytest==9.0.3
 PyHamcrest
 Faker
 pyyaml>=4.2b1
